@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Mahaveer Tution Classses — Online Courses & E-learning</title>
+<meta name="description" content="Mahaveer Tution Classes is a free education HTML template for online course platforms — playful hero with floating course cards, filterable course catalogue, course detail with curriculum, pricing, about and contact pages." />
+<meta name="theme-color" content="#F7941D" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23F7941D'/%3E%3Cpath d='M8 10.5c3-1.4 5.7-1.2 8 .6 2.3-1.8 5-2 8-.6v12c-3-1.4-5.7-1.2-8 .6-2.3-1.8-5-2-8-.6Z' fill='none' stroke='%231B1B1F' stroke-width='2.2' stroke-linejoin='round'/%3E%3Cpath d='M16 11.1v12' stroke='%231B1B1F' stroke-width='2.2'/%3E%3C/svg%3E" />
+
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Mulish:wght@400;500;600;700&family=Caveat:wght@500;700&display=swap" rel="stylesheet" />
+<link rel="preconnect" href="https://images.pexels.com" crossorigin />
+
+<link rel="stylesheet" href="assets/css/tokens.css" />
+<link rel="stylesheet" href="assets/css/site.css" />
+<link rel="stylesheet" href="assets/css/pages.css" />
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="header">
+  <div class="container header__inner">
+    <a class="brand" href="index.html" aria-label="Mahaveer Tution Classes — home">
+      <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M4 8.5c4-1.9 7.8-1.6 12 .9 4.2-2.5 8-2.8 12-.9v16c-4-1.9-7.8-1.6-12 .9-4.2-2.5-8-2.8-12-.9Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+        <path d="M16 9.4v16" stroke="currentColor" stroke-width="2.4" />
+        <circle cx="25" cy="6" r="3.2" fill="var(--sage)" />
+      </svg>
+      <span class="brand__word">Mahaveer Tution Classes</span>
+    </a>
+
+    <nav class="nav" id="site-nav" aria-label="Main">
+      <a href="index.html" aria-current="page">Home</a>
+      <a href="courses.html">Courses</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a class="nav__cta" href="courses.html">Join our course</a>
+    </nav>
+
+    <div class="header__tools">
+      <a class="header__search" href="courses.html#search">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+        <span>Search</span>
+      </a>
+      <a class="btn btn--outline header__cta" href="courses.html">Join our class</a>
+      <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ============ HERO: headline left, blob portrait with sticker cards right ============ -->
+<section class="hero" aria-labelledby="hero-title">
+  <div class="container hero__grid">
+    <div class="hero__copy">
+      <h1 id="hero-title">"Every child<svg class="squiggle" viewBox="0 0 120 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34c18 4 34-2 38-12 3-8-7-12-11-5-5 9 8 17 24 16 20-1 36-12 52-22"/><path d="M100 6l15 5-9 13"/></svg><br /><span class="hl">C</span>an shine"</h1>
+      <p class="hero__lede">Quality Education for Classes 1st to 10th. Learn with experienced teachers, build strong concepts, and grow with confidence.</p>
+      <div class="hero__ctas">
+        <a class="btn btn--orange" href="courses.html">Get started <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="hero__how" href="#how"><span class="hero__play" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg></span>How it works</a>
+      </div>
+    </div>
+
+    <div class="hero__media">
+      <svg class="burst hero__burst" viewBox="0 0 100 100" aria-hidden="true">
+        <path d="M50 4v92M4 50h92M17 17l66 66M83 17 17 83M30 8l40 84M8 30l84 40M70 8 30 92M92 30 8 70" />
+      </svg>
+      <figure class="blob">
+        <img
+    src="assets/img/mahaveer-logo.png"
+    alt="Students studying at Mahaveer Tuition Classes"
+    width="900"
+    height="1000"
+    fetchpriority="high"
+    decoding="async"
+    sizes="(max-width: 900px) 90vw, 44vw"
+  />
+      </figure>
+    </div>
+  </div>
+
+  <div class="container hero__row">
+    <div class="collage" aria-hidden="true">
+      <img src="https://images.pexels.com/photos/8199759/pexels-photo-8199759.jpeg?auto=compress&cs=tinysrgb&w=500&h=560&fit=crop" alt="" width="500" height="560" decoding="async" />
+      <img
+  src="assets/img/mahaveer-students.png"
+  alt="Students studying at Mahaveer Tuition Classes"
+  width="500"
+  height="360"
+  decoding="async"
+/>
+      <img src="https://images.pexels.com/photos/16420473/pexels-photo-16420473.jpeg?auto=compress&cs=tinysrgb&w=500&h=360&fit=crop" alt="" width="500" height="360" decoding="async" />
+    </div>
+    <a class="process" href="#how">
+      <span class="process__ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg></span>
+      <span class="pill">Home Tuitions</span>
+      <span class="process__t">The learning process is simple</span>
+      <span class="process__go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+    </a>
+    <div class="stats">
+      <dl class="stats__list">
+        <div><dt>Years Of Educational Legacy</dt><dd>5<sup>+</sup></dd></div>
+        <div><dt>Join the classes</dt><dd>12<sup>+</sup></dd></div>
+      </dl>
+      <p class="happy"><span class="avatars"><img src="https://images.pexels.com/photos/1181742/pexels-photo-1181742.jpeg?auto=compress&cs=tinysrgb&w=96&h=96&fit=crop" alt="" width="96" height="96" loading="lazy" decoding="async" sizes="2.5rem" /><img src="https://images.pexels.com/photos/7752846/pexels-photo-7752846.jpeg?auto=compress&cs=tinysrgb&w=96&h=96&fit=crop" alt="" width="96" height="96" loading="lazy" decoding="async" sizes="2.5rem" /><img src="https://images.pexels.com/photos/7516387/pexels-photo-7516387.jpeg?auto=compress&cs=tinysrgb&w=96&h=96&fit=crop" alt="" width="96" height="96" loading="lazy" decoding="async" sizes="2.5rem" /><img src="https://images.pexels.com/photos/27268204/pexels-photo-27268204.jpeg?auto=compress&cs=tinysrgb&w=96&h=96&fit=crop" alt="" width="96" height="96" loading="lazy" decoding="async" sizes="2.5rem" /></span><span><strong>+12</strong> happy students</span></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ POPULAR COURSES ============ -->
+<section class="section" id="popular" aria-labelledby="pop-title">
+  <div class="container">
+    <div class="shead__row">
+      <div class="shead">
+        <p class="note">Handpicked this month</p>
+        <h2 id="pop-title">Most popular <span class="underline">courses</span> <svg class="squiggle" viewBox="0 0 120 48" fill="none" stroke="currentColor" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 34c18 4 34-2 38-12 3-8-7-12-11-5-5 9 8 17 24 16 20-1 36-12 52-22"/><path d="M100 6l15 5-9 13"/></svg></h2>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Course category">
+        <button role="tab" id="ct-all" aria-selected="true" aria-controls="pop-grid" data-cat="all">All</button>
+        <button role="tab" id="ct-design" aria-selected="false" aria-controls="pop-grid" data-cat="design" tabindex="-1">CBSC</button>
+        <button role="tab" id="ct-dev" aria-selected="false" aria-controls="pop-grid" data-cat="development" tabindex="-1">GSEB</button>
+        <button role="tab" id="ct-biz" aria-selected="false" aria-controls="pop-grid" data-cat="business" tabindex="-1">Gujarat Board (English Medium)</button>
+        <button role="tab" id="ct-creative" aria-selected="false" aria-controls="pop-grid" data-cat="creative" tabindex="-1">Gujarat Board (G Medium)</button>
+      </div>
+    </div>
+    <div class="cgrid" id="pop-grid" role="tabpanel" aria-labelledby="ct-all" data-pop-grid>
+        <article class="ccard ccard--peach" data-cat="design" data-level="beginner" data-price="49" data-rating="4.9" data-students="3120" data-title="Visual Sketching for Designers">
+          <div class="ccard__media">
+            <img src="https://images.pexels.com/photos/6615235/pexels-photo-6615235.jpeg?auto=compress&cs=tinysrgb&w=720&h=480&fit=crop" alt="Architectural sketches, a tablet and drawing tools spread on a desk" width="720" height="480" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+            <span class="ccard__cat">CBSC All Subjects</span>
+          </div>
+          <div class="ccard__body">
+            <p class="ccard__meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>24 lacture per month</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1.5h per day</span></p>
+            <h3 class="ccard__title"><a href="course.html">Std: 3 to 10 for All Subjects </a></h3>
+			<ul class="ccard__points">
+				<li>Concept-based Learning</li>
+				<li>Regular Tests & Practice</li>
+				<li>Homework & Doubt Solving</li>
+				<li>Structured Revision</li>
+			</ul>           		
+		 </div>
+        </article>
+        <article class="ccard ccard--sage" data-cat="development" data-level="beginner" data-price="89" data-rating="4.8" data-students="11840" data-title="Web Development Bootcamp">
+          <div class="ccard__media">
+            <img src="https://images.pexels.com/photos/574071/pexels-photo-574071.jpeg?auto=compress&cs=tinysrgb&w=720&h=480&fit=crop" alt="Hands typing on a laptop showing code in an editor" width="720" height="480" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+            <span class="ccard__cat">GSEB All Subjects</span>
+          </div>
+          <div class="ccard__body">
+            <p class="ccard__meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>24 lacture per month</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1.5h per day</span></p>
+            <h3 class="ccard__title"><a href="course.html">Std: 3 to 10 for All Subjects</a></h3>
+            <ul class="ccard__points">
+				<li>Concept-based Learning</li>
+				<li>Regular Tests & Practice</li>
+				<li>Homework & Doubt Solving</li>
+				<li>Structured Revision</li>
+			</ul>   
+          </div>s
+        </article>
+
+        <article class="ccard ccard--sage" data-cat="business" data-level="intermediate" data-price="59" data-rating="4.7" data-students="2980" data-title="Marketing Strategy Workshop">
+          <div class="ccard__media">
+            <img src="https://images.pexels.com/photos/7710077/pexels-photo-7710077.jpeg?auto=compress&cs=tinysrgb&w=720&h=480&fit=crop" alt="Two colleagues planning in front of a flip chart covered in sticky notes" width="720" height="480" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+            <span class="ccard__cat">Gujarat Board English All Subjects</span>
+          </div>
+          <div class="ccard__body">
+            <p class="ccard__meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>24 lacture per month</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1.5h per day</span></p>
+            <h3 class="ccard__title"><a href="course.html">Std: 3 to 10 for All Subjects</a></h3>
+             <ul class="ccard__points">
+				<li>Concept-based Learning</li>
+				<li>Regular Tests & Practice</li>
+				<li>Homework & Doubt Solving</li>
+				<li>Structured Revision</li>
+			</ul>
+          </div>
+        </article>
+        <article class="ccard ccard--peach" data-cat="creative" data-level="beginner" data-price="39" data-rating="4.9" data-students="4410" data-title="Photography: Mastering Light">
+          <div class="ccard__media">
+            <img src="https://images.pexels.com/photos/759960/pexels-photo-759960.jpeg?auto=compress&cs=tinysrgb&w=720&h=480&fit=crop" alt="Hand holding a camera lens up to a misty autumn park" width="720" height="480" loading="lazy" decoding="async" sizes="(max-width: 640px) 100vw, (max-width: 1024px) 50vw, 33vw" />
+            <span class="ccard__cat">Gujarat Board Gujarati All Subjects</span>
+          </div>
+          <div class="ccard__body">
+            <p class="ccard__meta"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>24 lacture per month</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1.5h per day</span></p>
+            <h3 class="ccard__title"><a href="course.html">Std: 3 to 10 for All Subjects</a></h3>
+            <ul class="ccard__points">
+				<li>Concept-based Learning</li>
+				<li>Regular Tests & Practice</li>
+				<li>Homework & Doubt Solving</li>
+				<li>Structured Revision</li>
+			</ul>
+          </div>
+        </article>
+
+    </div>
+    <p class="pop-foot"><a class="btn btn--outline" href="courses.html">Browse all courses <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></p>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section section--soft how" id="how" aria-labelledby="how-title">
+  <div class="container">
+    <div class="shead shead--center" data-reveal>
+      <p class="note">No timetable, no pressure</p>
+      <h2 id="how-title">How learning works here</h2>
+      <p>“Learn Better, Grow Brighter, Succeed Together!”</p>
+    </div>
+    <ol class="steps">
+      <li class="step step--peach" data-reveal>
+        <span class="step__n">1</span>
+        <h3>Personal Attention</h3>
+        <p>Individual guidance for every student.</p>
+      </li>
+      <li class="step step--sage" data-reveal>
+        <span class="step__n">2</span>
+        <h3>Understand the Basics</h3>
+        <p>We focus on building strong concepts.</p>
+      </li>
+      <li class="step step--peach" data-reveal>
+        <span class="step__n">3</span>
+        <h3>Learn Step by Step</h3>
+        <p>Easy and effective teaching methods.</p>
+      </li>
+      <li class="step step--sage" data-reveal>
+        <span class="step__n">4</span>
+        <h3>Practice Regularly</h3>
+        <p>Worksheets, assignments and activities.</p>
+      </li>
+	   <li class="step step--sage" data-reveal>
+        <span class="step__n">5</span>
+        <h3>Test & Improve</h3>
+        <p>Regular tests to track progress.</p>
+      </li>
+	   <li class="step step--peach" data-reveal>
+        <span class="step__n">6</span>
+        <h3>Achieve Success</h3>
+        <p>Building confidence and academic excellence.</p>
+      </li>
+    </ol>
+    <svg class="how__path" viewBox="0 0 1000 60" preserveAspectRatio="none" aria-hidden="true"><path d="M10 40C120 0 220 60 330 30s220-30 340 0 220 20 320-10" /></svg>
+  </div>
+</section>
+
+<!-- ============ WHO WE ARE ============ -->
+<section class="section who" aria-labelledby="who-title">
+  <div class="container who__grid">
+    <div class="who__media" data-reveal>
+      <img class="who__big" src="https://images.pexels.com/photos/8199770/pexels-photo-8199770.jpeg?auto=compress&cs=tinysrgb&w=800&h=900&fit=crop" alt="Two students at a library desk smiling at a laptop screen, notes spread beside them" width="800" height="900" loading="lazy" decoding="async" sizes="(max-width: 900px) 90vw, 40vw" />
+    
+    </div>
+    <div class="who__copy">
+      <p class="note">Who we are</p>
+      <h2 id="who-title">We <span class="underline">Building Strong Foundations for a Brighter Future</span> </h2>
+      <p>We believe every child has the potential to succeed. Our focus is on strong basic concepts, easy learning methods, personal attention and regular practice. Mahaveer Tuition Classes is a dedicated learning centre committed to providing quality education to students from Std. 1 to 10.</p>
+      <ul class="ticks">
+        <li><strong>Quality Education for Every Child</strong></li>
+        <li><strong>Personal Attention to Every Student</strong></li>
+        <li><strong>Strong Basic Concepts</strong></li>
+      </ul>
+      <a class="btn btn--ink" href="about.html">Meet the team <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MENTORS ============ -->
+<section class="section" aria-labelledby="men-title">
+  <div class="container">
+    <div class="shead__row">
+      <div class="shead">
+        <p class="note">Learn from the best</p>
+        <h2 id="men-title">Meet your mentor</h2>
+      </div>
+    </div>
+    <ul class="mentors">
+        <li class="mentor mentor--sage">
+          <div class="mentor__photo">
+            <img
+  src="assets/img/mahaveer-teacher.png"
+  alt="Teacher of Mahaveer Tuition Classes"
+  width="600"
+  height="680"
+  loading="lazy"
+  decoding="async"
+  sizes="(max-width: 760px) 50vw, 25vw"
+/>
+            <div class="mentor__chip">
+              <span><strong>Neel Jasani</strong><small>All Subjects</small></span>
+            </div>
+          </div>
+        </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section class="section section--soft" aria-labelledby="rev-title">
+  <div class="container">
+    <div class="shead shead--center" data-reveal>
+      <p class="note">Kind words</p>
+      <h2 id="rev-title">Students say it better</h2>
+    </div>
+    <div class="quotes">
+      <figure class="quote quote--peach" data-reveal>
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote>I finished the sketching course on my lunch breaks and got my first freelance client a month later.</blockquote>
+        <figcaption><img src="https://images.pexels.com/photos/5908493/pexels-photo-5908493.jpeg?auto=compress&cs=tinysrgb&w=160&h=160&fit=crop" alt="Portrait of Sophie Lindgren" width="160" height="160" loading="lazy" decoding="async" sizes="3rem" /><span><strong>Sophie Lindgren</strong><small>Junior product designer</small></span></figcaption>
+      </figure>
+      <figure class="quote quote--sage" data-reveal>
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote>The mentor feedback is the real course. Rahul pointed out three bugs I would never have found myself.</blockquote>
+        <figcaption><img src="https://images.pexels.com/photos/36291553/pexels-photo-36291553.jpeg?auto=compress&cs=tinysrgb&w=160&h=160&fit=crop" alt="Portrait of Arjun Nair" width="160" height="160" loading="lazy" decoding="async" sizes="3rem" /><span><strong>Arjun Nair</strong><small>Web developer, Kochi</small></span></figcaption>
+      </figure>
+      <figure class="quote quote--peach" data-reveal>
+        <span class="quote__mark" aria-hidden="true">“</span>
+        <blockquote>Lessons are short enough to fit around two kids, and I never felt behind. Photography finally clicked.</blockquote>
+        <figcaption><img src="https://images.pexels.com/photos/20327630/pexels-photo-20327630.jpeg?auto=compress&cs=tinysrgb&w=160&h=160&fit=crop" alt="Portrait of Clara Moretti" width="160" height="160" loading="lazy" decoding="async" sizes="3rem" /><span><strong>Clara Moretti</strong><small>Hobby photographer</small></span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="footer__cta">
+      <p class="footer__big">Learn something new<br /> <span class="footer__hl">this week.</span></p>
+      <form class="subscribe" data-demo-form novalidate>
+        <label class="footer__label" for="sub-email">Get one free lesson every Friday</label>
+        <div class="subscribe__row">
+          <input id="sub-email" type="email" name="email" placeholder="you@example.com" autocomplete="email" required />
+          <button class="btn btn--orange" type="submit">Subscribe</button>
+        </div>
+        <p class="form-note" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div class="footer__grid">
+      <div class="footer__about">
+        <a class="brand brand--light" href="index.html" aria-label="Mahaveer Tution Classes — home">
+          <svg class="brand__mark" viewBox="0 0 32 32" aria-hidden="true">
+            <path d="M4 8.5c4-1.9 7.8-1.6 12 .9 4.2-2.5 8-2.8 12-.9v16c-4-1.9-7.8-1.6-12 .9-4.2-2.5-8-2.8-12-.9Z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" />
+            <path d="M16 9.4v16" stroke="currentColor" stroke-width="2.4" />
+            <circle cx="25" cy="6" r="3.2" fill="var(--sage)" />
+          </svg>
+          <span class="brand__word">Mahaveer Tution Classes</span>
+        </a>
+        <p>Short, practical online courses taught by people who do the work every day.</p>
+      </div>
+      <div>
+        <p class="footer__h">Learn</p>
+        <ul>
+          <li><a href="courses.html">All courses</a></li>
+          <li><a href="course.html">Course detail</a></li>
+          <li><a href="pricing.html">Pricing</a></li>
+          <li><a href="index.html#how">How it works</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__h">School</p>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="about.html#mentors">Mentors</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="404.html">404 page</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="footer__h">Say hello</p>
+        <address>
+          New Alkapuri, Gotri Laxmipura Road, Vadodara, Gujarat.
+           <a href="mailto:neeljasani99@gmail.com">neeljasani99@gmail.com</a><br />
+          <a href="tel:+919601516206">+91 9601516206</a>
+        </address>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <p>&copy; <span data-year>2026</span> Mahaveer Tution Classes.
+    </div>
+  </div>
+</footer>
+
+<div class="toast" role="status" aria-live="polite" hidden></div>
+<script src="assets/js/main.js" defer></script>
+</body>
+</html>
