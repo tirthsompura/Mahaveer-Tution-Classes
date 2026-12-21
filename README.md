@@ -1,4 +1,4 @@
-# Lernwick — Online Course & Education HTML Template
+# Mahaveer Tution Classes — Online Course & Education HTML Template
 
 Free, static e-learning template from [html.design](https://html.design/).
 Seven pages, three stylesheets, one vanilla script. No framework, no build step, no dependencies.
