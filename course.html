@@ -54,10 +54,12 @@
 <section class="chero" aria-labelledby="pg-title">
   <div class="container chero__grid">
     <div class="chero__copy">
-      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="courses.html">Courses</a></li><li aria-current="page">CBSC All Subjects</li></ol>
+      <ol class="crumbs"><li><a href="index.html">Home</a></li><li><a href="courses.html">Courses</a></li>
+	  <li aria-current="page" id="course-crumb">CBSE All Subjects</li>
+	  </ol>
       
-      <h1 id="pg-title">Std: 3 to 10 for All Subjects</h1>
-      <p class="chero__lede">Learn all subjects from Std. 1 to 10 with clear concepts, expert guidance, regular practice, and personal attention to build a strong academic foundation.</p>
+      <h1 id="course-title">Std: 1 to 10 for All Subjects</h1>
+      <p class="chero__lede" id="course-description">Learn all subjects from Std. 1 to 10 with clear concepts, expert guidance, regular practice, and personal attention to build a strong academic foundation.</p>
       <ul class="chero__meta">
         <li>120 students</li>
         <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m10 9 5 3-5 3Z"/></svg>24 lacture per month</li>
@@ -66,8 +68,17 @@
       <p class="chero__by"><img src="https://images.pexels.com/photos/1181742/pexels-photo-1181742.jpeg?auto=compress&cs=tinysrgb&w=96&h=96&fit=crop" alt="" width="96" height="96" decoding="async" /><span>Taught by <a href="#tab-mentor" data-open-tab="tab-mentor"><strong>Neel Jasani</strong></a></span></p>
     </div>
     <div class="chero__media">
-      <img src="https://images.pexels.com/photos/6615235/pexels-photo-6615235.jpeg?auto=compress&cs=tinysrgb&w=900&h=640&fit=crop" alt="Architectural sketches, a tablet and drawing tools spread on a desk" width="900" height="640" fetchpriority="high" decoding="async" sizes="(max-width: 900px) 90vw, 45vw" />
-    </div>
+    <img
+  id="course-hero-image"
+  src="assets/img/cbsc-board-class-landscape.png"
+  alt="CBSE Board all subjects"
+  width="900"
+  height="640"
+  fetchpriority="high"
+  decoding="async"
+  sizes="(max-width: 900px) 90vw, 45vw"
+/>
+	</div>
   </div>
 </section>
 
@@ -81,7 +92,7 @@
 
       <div class="tpanel" id="p-overview" role="tabpanel" aria-labelledby="tab-overview" tabindex="0">
         <h2 class="tpanel__h">What you’ll learn</h2>
-        <ul class="learn">
+        <ul class="learn" id="course-learn-list">
           <li>Understand basic concepts of all subjects</li>
           <li>Improve reading, writing, and mathematical skills.</li>
           <li>Learn English, Maths, Science, and Social Science.</li>
@@ -100,7 +111,7 @@
         <div class="mcard">
           <img src="https://images.pexels.com/photos/1181742/pexels-photo-1181742.jpeg?auto=compress&cs=tinysrgb&w=320&h=320&fit=crop" alt="Portrait of Karen Osei" width="320" height="320" loading="lazy" decoding="async" sizes="8rem" />
           <div>
-            <h2 class="tpanel__h">Neel Jasani<small>All Subjects</small></h2>
+            <h2 class="tpanel__h" id="mentor-course-title">Neel Jasani<small>All Subjects</small></h2>
             <p>Neel Jasani is dedicated to making learning simple and enjoyable for every student. With a focus on clear explanations, strong fundamentals, and personal attention, he guides students from Std. 1 to 10 towards better understanding and academic success.</p>
             <ul class="mcard__stats"><li><strong>3 to 10</strong> Classes</li><li><strong>120</strong> students</li><li></ul>
           </div>
@@ -179,6 +190,7 @@
 </footer>
 
 <div class="toast" role="status" aria-live="polite" hidden></div>
-<script src="assets/js/main.js" defer></script>
+<script src="./assets/js/main.js"></script>
+<script src="./assets/js/course-details.js"></script>
 </body>
 </html>
