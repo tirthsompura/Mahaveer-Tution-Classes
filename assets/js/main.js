@@ -256,6 +256,10 @@
     const rules = {
       name: (v) => (v.trim().length >= 2 ? "" : "Please tell us your name."),
       email: (v) => (EMAIL.test(v.trim()) ? "" : "Please enter a valid email."),
+      phone: (v) => {
+        const v2 = v.trim().replace(/^\+91 ?/, "").replace(/^91/, "");
+        return /^\d{10}$/.test(v2) ? "" : "Please enter a valid Indian mobile number (10 digits, optionally with +91 or 91 prefix).";
+      },
       message: (v) => (v.trim().length >= 10 ? "" : "A little more detail, please (10+ characters)."),
     };
     Object.keys(rules).forEach((n) => {
