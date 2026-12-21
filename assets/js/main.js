@@ -249,83 +249,134 @@
   const contact = $("[data-contact]");
   if (contact) {
     const topicChips = $$("[data-topic-v]", contact);
+
     topicChips.forEach((c) => c.addEventListener("click", () => {
-      topicChips.forEach((x) => x.setAttribute("aria-pressed", String(x === c)));
+      topicChips.forEach((x) =>
+        x.setAttribute("aria-pressed", String(x === c))
+      );
       contact.elements["fi-text-topic"].value = c.dataset.topicV;
     }));
+
     const FORM_ID = "8bwxx3uo3iw";
     const forminit = new Forminit();
-    const phoneRe = /^\d{10}$/;
-    const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
     contact.addEventListener("submit", (e) => {
-      // Prevent duplicate submissions and cache button references
+      e.preventDefault();
+
       const submitBtn = $("button[type=submit]", contact);
       const origBtnText = submitBtn.textContent;
-      if (submitBtn.disabled) {
-        e.preventDefault();
-        return;
-      }
-      e.preventDefault();
+
+      // Prevent duplicate submissions
+      if (submitBtn.disabled) return;
+
       let first = null;
-      // Validate name (fi-sender-fullName)
+
+      // Validate name
       const nameEl = contact.elements["fi-sender-fullName"];
       const nameVal = nameEl.value.trim();
-      const nameMsg = nameVal.length >= 2 ? "" : "Please tell us your name.";
+      const nameMsg =
+        nameVal.length >= 2 ? "" : "Please tell us your name.";
+
       setErr(nameEl, nameMsg);
       if (nameMsg && !first) first = nameEl;
-      // Validate email (fi-sender-email)
+
+      // Validate email
       const emailEl = contact.elements["fi-sender-email"];
       const emailVal = emailEl.value.trim();
-      const emailMsg = EMAIL.test(emailVal) ? "" : "Please enter a valid email.";
+      const emailMsg = EMAIL.test(emailVal)
+        ? ""
+        : "Please enter a valid email.";
+
       setErr(emailEl, emailMsg);
       if (emailMsg && !first) first = emailEl;
-      // Validate Indian phone (fi-sender-phone)
+
+      // Validate Indian phone number
       const phoneEl = contact.elements["fi-sender-phone"];
       const phoneVal = phoneEl.value.trim();
-      // Accept exactly 10 digits, optional 91 or +91 prefix
+
+      // Accept 10 digits, 91 + 10 digits, or +91 + 10 digits
       const phoneValid = /^(?:\+91|91)?\d{10}$/.test(phoneVal);
-      const phoneNorm = phoneValid ? `+91${phoneVal.replace(/^(?:\+91|91)?/, "")}` : "";
-      const phoneMsg = phoneValid ? "" : "Please enter a valid Indian mobile number (10 digits, optionally with +91 or 91 prefix).";
+
+      const phoneNorm = phoneValid
+        ? `+91${phoneVal.replace(/^(?:\+91|91)?/, "")}`
+        : "";
+
+      const phoneMsg = phoneValid
+        ? ""
+        : "Please enter a valid Indian mobile number (10 digits, optionally with +91 or 91 prefix).";
+
       setErr(phoneEl, phoneMsg);
-      if (!phoneValid && !first) first = phoneEl;
-      // Validate message (fi-text-message)
+      if (phoneMsg && !first) first = phoneEl;
+
+      // Validate message
       const msgEl = contact.elements["fi-text-message"];
       const actualMsgVal = msgEl.value.trim();
-      const msgMsg = actualMsgVal.length >= 10 ? "" : "A little more detail, please (10+ characters).";
+      const msgMsg = actualMsgVal.length >= 10
+        ? ""
+        : "A little more detail, please (10+ characters).";
+
       setErr(msgEl, msgMsg);
       if (msgMsg && !first) first = msgEl;
+
+      // Stop if validation fails
+      const note = $(".form-note", contact);
+
       if (first) {
-        $(".form-note", contact).className = "form-note is-err";
-        $(".form-note", contact).textContent = "Please check the highlighted fields.";
-        submitBtn.disabled = false;
-        submitBtn.textContent = origBtnText;
+        note.className = "form-note is-err";
+        note.textContent = "Please check the highlighted fields.";
+        first.focus();
         return;
       }
-      // All valid — submit via Forminit
+
+      // Submit through Forminit
       submitBtn.disabled = true;
       submitBtn.textContent = "Sending...";
-      const note = $(".form-note", contact);
+
       const formData = new FormData(contact);
       formData.set("fi-sender-phone", phoneNorm);
-      forminit.submit(FORM_ID, formData).then((response) => {
-        // Show success only when SDK confirms no error
-        if (response && response.error) {
-          throw new Error(response.error);
-        }
-        submitBtn.disabled = false;
-        submitBtn.textContent = origBtnText;
-        note.className = "form-note is-ok";
-        note.textContent = "Your message has been sent! We'll reply within one working day.";
-        contact.reset();
-        contact.elements["fi-text-topic"].value = "A course";
-        topicChips.forEach((x, i) => x.setAttribute("aria-pressed", String(i === 0)));
-      }).catch((error) => {
-        // Handle errors and restore button state in all cases
-        submitBtn.disabled = false;
-        submitBtn.textContent = origBtnText;
-        note.className = "form-note is-err";
-        note.textContent = error && error.message ? error.message : "Failed to send. Please try again later.";
-      });
+
+      Promise.resolve()
+        .then(() => forminit.submit(FORM_ID, formData))
+        .then(({ data, error } = {}) => {
+          // Confirm successful Forminit response
+          if (error) {
+            throw new Error(
+              typeof error === "string"
+                ? error
+                : "Form submission failed."
+            );
+          }
+
+          if (!data) {
+            throw new Error("Submission was not confirmed.");
+          }
+
+          // Success
+          note.className = "form-note is-ok";
+          note.textContent =
+            "Your message has been sent! We'll reply within one working day.";
+
+          contact.reset();
+
+          // Reset topic to default
+          contact.elements["fi-text-topic"].value = "A course";
+
+          topicChips.forEach((x, i) =>
+            x.setAttribute("aria-pressed", String(i === 0))
+          );
+        })
+        .catch((error) => {
+          console.error("Forminit submission error:", error);
+
+          note.className = "form-note is-err";
+          note.textContent =
+            "Failed to send. Please try again later.";
+        })
+        .finally(() => {
+          // Always restore submit button
+          submitBtn.disabled = false;
+          submitBtn.textContent = origBtnText;
+        });
     });
   }
 
