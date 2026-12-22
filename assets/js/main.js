@@ -288,6 +288,14 @@
       const phoneMsg = phoneValid ? "" : "Please enter a valid Indian mobile number (10 digits, optionally with +91 or 91 prefix).";
       setErr(phoneEl, phoneMsg);
       if (!phoneValid && !first) first = phoneEl;
+	  
+	  // Validate selected course
+		const courseEl = contact.elements["fi-select-course"];
+		const courseVal = courseEl.value.trim();
+		const courseMsg = courseVal ? "" : "Please select your course.";
+
+		setErr(courseEl, courseMsg);
+		if (courseMsg && !first) first = courseEl;
       // Validate message (fi-text-message)
       const msgEl = contact.elements["fi-text-message"];
       const actualMsgVal = msgEl.value.trim();
@@ -306,6 +314,8 @@
       submitBtn.textContent = "Sending...";
       const note = $(".form-note", contact);
       const formData = new FormData(contact);
+	  const courseEl = contact.elements["fi-select-course"];
+	  formData.set("fi-select-course", courseEl.value);
       formData.set("fi-sender-phone", phoneNorm);
       forminit.submit(FORM_ID, formData).then((response) => {
         // Show success only when SDK confirms no error
