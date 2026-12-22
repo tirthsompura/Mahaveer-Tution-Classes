@@ -321,11 +321,13 @@
       submitBtn.disabled = true;
       submitBtn.textContent = "Sending...";
       const note = $(".form-note", contact);
+	  
       const formData = new FormData(contact);
 	  formData.set("fi-select-class", classVal);
-	  const courseEl = contact.elements["fi-select-course"];
-	  formData.set("fi-select-course", courseEl.value);
-      formData.set("fi-sender-phone", phoneNorm);
+	  formData.set("fi-select-course", courseVal);
+	  formData.set("fi-sender-phone", phoneNorm);
+	  
+	  
       forminit.submit(FORM_ID, formData).then((response) => {
         // Show success only when SDK confirms no error
         if (response && response.error) {
