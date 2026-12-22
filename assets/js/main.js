@@ -296,6 +296,14 @@
 
 		setErr(courseEl, courseMsg);
 		if (courseMsg && !first) first = courseEl;
+		// Validate selected class
+		const classEl = contact.elements["fi-select-class"];
+		const classVal = classEl.value.trim();
+		const classMsg = classVal ? "" : "Please select your class.";
+
+		setErr(classEl, classMsg);
+		if (classMsg && !first) first = classEl;
+		
       // Validate message (fi-text-message)
       const msgEl = contact.elements["fi-text-message"];
       const actualMsgVal = msgEl.value.trim();
@@ -314,6 +322,7 @@
       submitBtn.textContent = "Sending...";
       const note = $(".form-note", contact);
       const formData = new FormData(contact);
+	  formData.set("fi-select-class", classVal);
 	  const courseEl = contact.elements["fi-select-course"];
 	  formData.set("fi-select-course", courseEl.value);
       formData.set("fi-sender-phone", phoneNorm);
