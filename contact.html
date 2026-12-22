@@ -70,15 +70,18 @@
       <div class="cform__row">
         <div class="field">
           <label for="c-name">Your name</label>
-<input class="input" id="c-name" name="fi-sender-fullName" autocomplete="name" required />
+<input class="input" id="c-name" name="fi-sender-fullName" autocomplete="name"  placeholder="Enter your name" required />
           <p class="field__err" data-err></p>
         </div>
         <div class="field">
           <label for="c-email">Email</label>
-          <input class="input" id="c-email" name="fi-sender-email" type="email" autocomplete="email" required />
+          <input class="input" id="c-email" name="fi-sender-email" type="email" autocomplete="email"  placeholder="Enter your email" required />
           <p class="field__err" data-err></p>
         </div>
-		<div class="field">
+		
+		
+		
+<div class="field">
   <label for="c-phone">Phone Number</label>
   <input
     class="input"
@@ -91,6 +94,26 @@
   />
   <p class="field__err" data-err></p>
 </div>
+
+<div class="field">
+  <label for="c-course">Select Your Course</label>
+  <select
+    class="input"
+    id="c-course"
+    name="fi-text-course"
+    required
+  >
+    <option value="" disabled selected>Select your course</option>
+    <option value="CBSE">CBSE</option>
+    <option value="GSEB">GSEB</option>
+    <option value="Gujarat Board (English Medium)">Gujarat Board (English Medium)</option>
+    <option value="Gujarat Board (Gujarati Medium)">Gujarat Board (Gujarati Medium)</option>
+  </select>
+  <p class="field__err" data-err></p>
+</div>
+
+		
+
       </div>
       <fieldset class="field">
         <legend class="label">I’m asking about</legend>
@@ -104,8 +127,8 @@
       </fieldset>
       <div class="field">
         <label for="c-msg">Message</label>
-        <textarea class="textarea" id="c-msg" name="fi-text-message" required minlength="10"></textarea>
-        <p class="field__err" data-err></p>
+        <textarea class="textarea" id="c-msg" name="fi-text-message"  placeholder="Enter your message here..." required minlength="10"></textarea>
+	  <p class="field__err" data-err></p>
       </div>
       <button class="btn btn--orange" type="submit">Send message <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <p class="form-note" role="status" aria-live="polite"></p>
@@ -127,35 +150,12 @@
     </aside>
   </div>
 </section>
-
-<section class="section section--soft" aria-labelledby="faq-title">
-  <div class="container faq">
-    <div class="shead">
-      <p class="note">Before you write</p>
-      <h2 id="faq-title">Quick answers</h2>
-    </div>
-    <div class="acc" data-acc>
-      <div class="acc__item">
-        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f1" id="f1-b">I can’t find my certificate.</button></h3>
-        <div class="acc__panel" id="f1" role="region" aria-labelledby="f1-b" hidden><p>Certificates appear under Profile → Achievements once your final project is approved, usually within two working days of submitting it.</p></div>
-      </div>
-      <div class="acc__item">
-        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f2" id="f2-b">Can I switch to a different course?</button></h3>
-        <div class="acc__panel" id="f2" role="region" aria-labelledby="f2-b" hidden><p>Yes, within 30 days of buying. Reply to your receipt and tell us which course you’d prefer; we’ll swap it over.</p></div>
-      </div>
-      <div class="acc__item">
-        <h3><button class="acc__btn" type="button" aria-expanded="false" aria-controls="f3" id="f3-b">How do I become a mentor?</button></h3>
-        <div class="acc__panel" id="f3" role="region" aria-labelledby="f3-b" hidden><p>Choose “Becoming a mentor” above and tell us what you teach. We look for at least five years of hands-on work and a real enjoyment of explaining things.</p></div>
-      </div>
-    </div>
-  </div>
-</section>
 </main>
 
 <footer class="footer">
   <div class="container">
     <div class="footer__cta">
-      <p class="footer__big">Learn something new<br /> <span class="footer__hl">this week.</span></p>
+      <p class="footer__big">Learn something new<br /> <span class="footer__hl">this year.</span></p>
 
     </div>
 
@@ -169,7 +169,7 @@
 />
           <span class="brand__word">Mahaveer Tution Classes</span>
         </a>
-        <p>Short, practical online courses taught by people who do the work every day.</p>
+        <p>Quality Education, Personal Attention, and Better Learning for Every Student.</p>
       </div>
       <div>
         <p class="footer__h">Learn</p>
