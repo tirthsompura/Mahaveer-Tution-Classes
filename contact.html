@@ -78,42 +78,56 @@
           <input class="input" id="c-email" name="fi-sender-email" type="email" autocomplete="email"  placeholder="Enter your email" required />
           <p class="field__err" data-err></p>
         </div>
-		
-		
-		
-<div class="field">
-  <label for="c-phone">Phone Number</label>
-  <input
-    class="input"
-    id="c-phone"
-    name="fi-sender-phone"
-    type="tel"
-    autocomplete="tel"
-    placeholder="Enter your phone number"
-    required
-  />
-  <p class="field__err" data-err></p>
-</div>
-
-<div class="field">
-  <label for="c-course">Select Your Course</label>
-  <select
-    class="input"
-    id="c-course"
-   name="fi-select-course"
-    required
-  >
-    <option value="" disabled selected>Select your course</option>
-    <option value="CBSE">CBSE</option>
-    <option value="GSEB">GSEB</option>
-    <option value="Gujarat Board (English Medium)">Gujarat Board (English Medium)</option>
-    <option value="Gujarat Board (Gujarati Medium)">Gujarat Board (Gujarati Medium)</option>
-  </select>
-  <p class="field__err" data-err></p>
-</div>
-
-		
-
+		<div class="field">
+		  <label for="c-phone">Phone Number</label>
+		  <input
+			class="input"
+			id="c-phone"
+			name="fi-sender-phone"
+			type="tel"
+			autocomplete="tel"
+			placeholder="Enter your phone number"
+			required
+		  />
+		  <p class="field__err" data-err></p>
+		</div>
+		<div class="field">
+		  <label for="c-course">Select Your Course</label>
+		  <select
+			class="input"
+			id="c-course"
+			name="fi-select-course"
+			required
+		  >
+			<option value="" disabled selected>Select your course</option>
+			<option value="CBSE">CBSE</option>
+			<option value="GSEB">GSEB</option>
+			<option value="Gujarat Board (English Medium)">Gujarat Board (English Medium)</option>
+			<option value="Gujarat Board (Gujarati Medium)">Gujarat Board (Gujarati Medium)</option>
+		  </select>
+		  <p class="field__err" data-err></p>
+		</div>
+		<div class="field" style="grid-column: 1 / -1; width: 100%;">
+		  <label for="c-class">Select Your Class</label>
+		  <select
+			class="input"
+			id="c-class"
+			name="fi-select-class"
+			style="width: 100%;"
+			required
+		  >
+			<option value="" disabled selected>Select your class</option>
+			<option value="Class 3">Class 3</option>
+			<option value="Class 4">Class 4</option>
+			<option value="Class 5">Class 5</option>
+			<option value="Class 6">Class 6</option>
+			<option value="Class 7">Class 7</option>
+			<option value="Class 8">Class 8</option>
+			<option value="Class 9">Class 9</option>
+			<option value="Class 10">Class 10</option>
+		  </select>
+		  <p class="field__err" data-err></p>
+		</div>
       </div>
       <fieldset class="field">
         <legend class="label">I’m asking about</legend>
