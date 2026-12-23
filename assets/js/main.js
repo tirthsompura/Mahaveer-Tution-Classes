@@ -338,7 +338,7 @@
         note.className = "form-note is-ok";
         note.textContent = "Your message has been sent! We'll reply within one working day.";
         contact.reset();
-        contact.elements["fi-text-topic"].value = "A course";
+        contact.elements["fi-text-topic"].value = "Admission Inquiry";
         topicChips.forEach((x, i) => x.setAttribute("aria-pressed", String(i === 0)));
       }).catch((error) => {
         // Handle errors and restore button state in all cases
