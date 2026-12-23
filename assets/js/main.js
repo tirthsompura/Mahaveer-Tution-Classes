@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Lernwick — site script (vanilla, no dependencies)
+   Mahaveer Tution Classes — site script (vanilla, no dependencies)
    menu · tabs · popular filter · master-class countdown · catalogue filters ·
    course tabs · coupon · wishlist · billing toggle · accordion · forms · reveal
    ========================================================================== */
@@ -151,8 +151,8 @@
         c.hidden = !hit;
         if (hit) shown++;
       });
-      count.textContent = shown;
-      empty.hidden = shown > 0;
+      if (count) count.textContent = shown;
+      if (empty) empty.hidden = shown > 0;
     }
 
     chips.forEach((c) => c.addEventListener("click", () => {
@@ -207,10 +207,10 @@
       wish.setAttribute("aria-pressed", String(on));
       wish.textContent = on ? "♥ Saved for later" : "♡ Save for later";
     };
-    paint(store.get("lw-wish", false));
+    paint(store.get("mtc-wish", false));
     wish.addEventListener("click", () => {
       const on = wish.getAttribute("aria-pressed") !== "true";
-      store.set("lw-wish", on);
+      store.set("mtc-wish", on);
       paint(on);
     });
   }
