@@ -39,10 +39,24 @@
       <a href="about.html">About</a>
       <a href="contact.html" aria-current="page">Contact</a>
       <a class="nav__cta" href="courses.html">Join our class</a>
+	    <a class="nav__cta nav__whatsapp"
+		  href="https://wa.me/919601516206?text=Hello%2C%20I%20want%20to%20enquire%20about%20admission%20at%20Mahaveer%20Tution%20Classes."
+		  target="_blank"
+		  rel="noopener"> WhatsApp Admission
+		  </a>
     </nav>
 
     <div class="header__tools">
       <a class="btn btn--outline header__cta" href="courses.html">Join our class</a>
+	  	    <a
+    class="btn"
+    href="https://wa.me/919601516206?text=Hello%2C%20I%20want%20to%20enquire%20about%20admission%20at%20Mahaveer%20Tution%20Classes."
+    target="_blank"
+    rel="noopener"
+    style="background: #25D366; color: #fff;"
+  >
+    WhatsApp Admission
+  </a>
       <button class="burger" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
         <span></span><span></span><span></span>
       </button>
@@ -131,18 +145,16 @@
 		  <p class="field__err" data-err></p>
 		</div>
       </div>
-	
-	<fieldset class="field">
-	  <legend class="label">I’m asking about</legend>
-	  <div class="chips" data-topic>
-	    <button class="chip" type="button" aria-pressed="true" data-topic-v="Admission Inquiry">Admission Inquiry</button>
-	    <button class="chip" type="button" aria-pressed="false" data-topic-v="Fees Inquiry">Fees Inquiry</button>
-	    <button class="chip" type="button" aria-pressed="false" data-topic-v="Demo Class">Demo Class</button>
-	    <button class="chip" type="button" aria-pressed="false" data-topic-v="General Inquiry">General Inquiry</button>
-	  </div>
-	  <input type="hidden" name="fi-text-topic" value="Admission Inquiry" />
-	</fieldset>
-	
+      <fieldset class="field">
+        <legend class="label">I’m asking about</legend>
+        <div class="chips" data-topic>
+          <button class="chip" type="button" aria-pressed="true" data-topic-v="A course">Admission Inquiry</button>
+          <button class="chip" type="button" aria-pressed="false" data-topic-v="Team plan">Fees Inquiry</button>
+          <button class="chip" type="button" aria-pressed="false" data-topic-v="Becoming a mentor">Demo Class</button>
+          <button class="chip" type="button" aria-pressed="false" data-topic-v="Something else">General Inquiry</button>
+        </div>
+        <input type="hidden" name="fi-text-topic" value="A course" />
+      </fieldset>
       <div class="field">
         <label for="c-msg">Message</label>
         <textarea class="textarea" id="c-msg" name="fi-text-message"  placeholder="Enter your message here..." required minlength="10"></textarea>
