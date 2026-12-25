@@ -239,3 +239,31 @@
     display: none;
   }
 }
+
+/* --- desktop header text alignment fix --- */
+@media (min-width: 981px) {
+  .brand {
+    flex-shrink: 0;
+  }
+
+  .brand__word {
+    white-space: nowrap;
+    font-size: 1.3rem;
+  }
+
+  .nav {
+    flex: 1;
+    justify-content: center;
+    gap: .15rem;
+  }
+
+  .nav a {
+    white-space: nowrap;
+    padding-inline: .65rem;
+  }
+
+  .header__tools {
+    flex-shrink: 0;
+    gap: .7rem;
+  }
+}
