@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Lernwick — page sections
+   Mahaveer Tution Classes — page sections
    home · courses · course · pricing · about · contact · 404
    ========================================================================== */
 
@@ -412,4 +412,79 @@ legend { padding: 0; margin-bottom: .55rem; }
 
 .catalog {
   padding-top: 15px;
+}
+
+#course-hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.chero__media {
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  padding: 0;
+}
+
+.chero__media img,
+#course-hero-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+/* Justdial Review Stars */
+.review-stars {
+  color: #f5b400;
+  font-size: 1.8rem;
+  letter-spacing: 3px;
+  line-height: 1.4;
+  font-weight: 800;
+  margin-bottom: 12px;
+}
+/* Review Cards Spacing & Alignment Fix */
+
+.quotes {
+  align-items: stretch;
+}
+
+.quote {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  align-items: stretch;
+}
+
+.quote__mark {
+  line-height: 1;
+  margin-bottom: 12px;
+}
+
+.quote .review-stars {
+  font-size: 1.8rem;
+  color: #f5b400;
+  letter-spacing: 3px;
+  line-height: 1.2;
+  min-height: 1.2em;
+  margin: 0 0 12px;
+}
+
+.quote blockquote {
+  margin: 0;
+  padding: 0;
+  flex-grow: 1;
+}
+
+.quote .review-more {
+  margin: 12px 0 16px;
+}
+
+.quote figcaption {
+  margin-top: auto;
+}
+.quote__mark {
+  display: none;
 }
