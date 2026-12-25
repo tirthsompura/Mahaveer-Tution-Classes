@@ -235,6 +235,51 @@
     billBtns.forEach((b) => b.addEventListener("click", () => setBilling(b.dataset.billing)));
     $$("[data-plan]").forEach((b) => b.addEventListener("click", () => toast(`Demo: ${b.dataset.plan} plan selected. Connect your billing provider here.`)));
   }
+  
+    /* ---------- special classes: weekly / monthly schedule ---------- */
+  const schedule = $("[data-class-schedule]");
+
+  if (schedule) {
+    const buttons = $$("[data-schedule]", schedule);
+    const links = $$(".plans .plan a.btn--block");
+
+    const baseMessages = links.map((link) => {
+      const url = new URL(link.href);
+      return url.searchParams.get("text") || "";
+    });
+
+    function updateSchedule(mode) {
+      buttons.forEach((button) => {
+        button.setAttribute(
+          "aria-pressed",
+          String(button.dataset.schedule === mode)
+        );
+      });
+
+      links.forEach((link, index) => {
+        const url = new URL(link.href);
+        url.searchParams.set(
+          "text",
+          baseMessages[index] + " I prefer " + mode + " classes."
+        );
+        link.href = url.toString();
+      });
+    }
+
+    buttons.forEach((button) => {
+      button.addEventListener("click", () => {
+        updateSchedule(button.dataset.schedule);
+      });
+    });
+
+    const defaultButton = buttons.find(
+      (button) => button.getAttribute("aria-pressed") === "true"
+    );
+
+    if (defaultButton) {
+      updateSchedule(defaultButton.dataset.schedule);
+    }
+  }
 
   /* ---------- accordion ---------- */
   $$("[data-acc] .acc__btn").forEach((btn) => {
@@ -362,4 +407,24 @@
   } else {
     revealEls.forEach((el) => el.classList.add("is-in"));
   }
+})();
+
+/* ---------- Justdial Reviews: Read More / Read Less ---------- */
+(() => {
+  document.querySelectorAll(".review-more").forEach((button) => {
+    const review = button.closest(".quote");
+    const extraText = review?.querySelector(".review-extra");
+
+    if (!extraText) return;
+
+    button.setAttribute("aria-expanded", "false");
+
+    button.addEventListener("click", () => {
+      const expanded = button.getAttribute("aria-expanded") === "true";
+
+      extraText.hidden = expanded;
+      button.setAttribute("aria-expanded", String(!expanded));
+      button.textContent = expanded ? "Read More" : "Read Less";
+    });
+  });
 })();
